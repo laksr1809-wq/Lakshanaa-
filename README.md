@@ -1,22 +1,147 @@
-# Lakshanaa-
-# 💫 About Me:
-First-year Computer Science and Engineering student at Amrita Vishwa Vidyapeetham with a strong interest in software <br>development, AI/ML enthusiast and emerging technologies. Practical experience in developing hardware-based projects <br>using Arduino, Raspberry Pi Pico, and sensors. Interested in converting ideas into functional projects through planning, <br>development, testing, and implementation. Also has experience participating in technical activities, research, and <br>collaborative problem-solving. <br>TECHNICAL SKILLS <br>• Programming Languages: Python, SQL <br>• Web Technologies: HTML, fundamentals of web development <br>• Hardware and Embedded Systems: Arduino, Raspberry Pi Pico, sensor interfacing, circuit connections, and <br>microcontroller-based implementation <br>• Project Development: Working model development, hardware integration, project planning, implementation, and <br>testing <br>• Technical and Analytical Skills: Problem-solving, logical thinking, research, and analysis <br>• Professional Skills: Project coordination, task management, teamwork, communication, and collaborative <br>development <br>EDUCATION <br>B.Tech: Computer Science and Engineering <br>Amrita Vishwa Vidyapeetham <br><br>Title: B.Tech – Computer Science and Engineering <br>CERTIFICATIONS <br>• TechA – Python Developer Certification | Infosys <br>• Successfully completed the Python Developer certification. <br>• Strengthened programming fundamentals and practical understanding of Python through the certification <br>programme. <br>AREAS OF INTEREST <br>Python Programming | Software Development | Artificial Intelligence | Problem-Solving | Hardware-Based Project <br>Development <br>PROJECTS <br>Arduino-Based Obstacle-Avoiding Robot Car with Radar <br>• Designed and developed a functional robot car using an Arduino microcontroller. <br>• Implemented obstacle-detection and avoidance features to help the robot identify nearby objects and respond <br>accordingly. <br>• Incorporated radar functionality to improve object detection and demonstrate the movement of nearby obstacles. <br>• Worked on hardware connections, sensor interfacing, component integration, and testing. <br>• Gained practical experience in converting a project concept into a working hardware model. <br>• Microcontroller and Sensor-Based Practical Projects. <br>• Worked with Arduino and Raspberry Pi Pico as part of practical laboratory activities. <br>• Performed hardware connections and explored the use of sensors and microcontrollers in basic electronic <br>applications. <br>• Developed an understanding of circuit implementation, input and output connections, and basic hardware <br>troubleshooting. <br>LEADERSHIP AND ACHIEVEMENTS <br>• Unlox – Campus Ambassador (Shortlisted) <br>• Shortlisted for the Campus Ambassador role. <br>• Opportunity to support student engagement and communicate programme-related information within the college <br>community. <br>HACKATHON EXPERIENCE <br>• Smart India Hackathon (SIH) 2026 – Participant <br>• Problem Statement: Intelligent Freight Forecasting for Bulk Cargo Imports <br>• Participated in a national-level hackathon focused on developing a freight forecasting solution for bulk cargo <br>imports. <br>• Contributed to research and analysis of the problem statement, focusing on challenges in overseas cargo <br>transportation and vessel chartering. <br>• Explored factors affecting freight costs, vessel selection, shipping conditions, and procurement decisio
+<h1 align="center">Hi, I'm Lakshanaa S R 👋</h1>
+<p align="center">First-year B.Tech CSE student at Amrita Vishwa Vidyapeetham | Python · Web Development · AI/ML</p>
 
+---
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:laksr1809@gmail.com) 
+## 👩‍💻 About Me
+I'm a first-year Computer Science and Engineering student who loves turning ideas into working projects through planning, development, testing and implementation. I'm interested in software development, AI/ML and emerging technologies, and I have hands-on experience with hardware projects using Arduino and Raspberry Pi Pico.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Lakshanaa SR&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Lakshanaa SR&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Lakshanaa SR&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+---
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Lakshanaa SR&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## ⭐ Featured Project: Next.js Dashboard App
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+A full-stack finance dashboard built with **Next.js (App Router)** by following the official Next.js Learn course.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**What it covers**
+- Routing, layouts and navigation with the App Router
+- Data fetching and a database-backed dashboard
+- Search and pagination
+- Creating, editing and deleting invoices
+- Form validation and error handling
+- User authentication
+
+**Tech stack:** Next.js · React · TypeScript · Tailwind CSS
+
+🔗 **[View the project →](https://github.com/laksr1809-wq/Lakshanaa-sr)**
+
+---
+
+## 🛠️ Other Projects
+
+### 🚗 Arduino Obstacle-Avoiding Robot Car with Radar
+- Designed and built a working robot car using an Arduino microcontroller
+- Added obstacle detection and avoidance, plus radar to show nearby obstacles
+- Worked on wiring, sensor interfacing, integration and testing
+
+### 🔌 Microcontroller and Sensor Projects
+- Practical lab work with Arduino and Raspberry Pi Pico
+- Circuit connections, input/output handling and basic hardware troubleshooting
+
+---
+
+## 🏆 Hackathon
+**Smart India Hackathon (SIH) 2026, Participant**
+Problem statement: *Intelligent Freight Forecasting for Bulk Cargo Imports*. I researched the challenges of overseas cargo transport and vessel chartering, and the factors that affect freight costs and procurement decisions.
+
+---
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🎓 Certification
+**TechA, Python Developer Certification | Infosys**
+
+## 🌱 Currently Learning
+Flask (Python web development) · Web development fundamentals · AI/ML basics
+
+---
+
+## 🌐 Socials
+- 💼 LinkedIn: **<h1 align="center">Hi, I'm Lakshanaa S R 👋</h1>
+<p align="center">First-year B.Tech CSE student at Amrita Vishwa Vidyapeetham | Python · Web Development · AI/ML</p>
+
+---
+
+## 👩‍💻 About Me
+I'm a first-year Computer Science and Engineering student who loves turning ideas into working projects through planning, development, testing and implementation. I'm interested in software development, AI/ML and emerging technologies, and I have hands-on experience with hardware projects using Arduino and Raspberry Pi Pico.
+
+---
+
+## ⭐ Featured Project: Next.js Dashboard App
+
+A full-stack finance dashboard built with **Next.js (App Router)** by following the official Next.js Learn course.
+
+**What it covers**
+- Routing, layouts and navigation with the App Router
+- Data fetching and a database-backed dashboard
+- Search and pagination
+- Creating, editing and deleting invoices
+- Form validation and error handling
+- User authentication
+
+**Tech stack:** Next.js · React · TypeScript · Tailwind CSS
+
+🔗 **[View the project →](https://github.com/laksr1809-wq/Lakshanaa-sr)**
+
+---
+
+## 🛠️ Other Projects
+
+### 🚗 Arduino Obstacle-Avoiding Robot Car with Radar
+- Designed and built a working robot car using an Arduino microcontroller
+- Added obstacle detection and avoidance, plus radar to show nearby obstacles
+- Worked on wiring, sensor interfacing, integration and testing
+
+### 🔌 Microcontroller and Sensor Projects
+- Practical lab work with Arduino and Raspberry Pi Pico
+- Circuit connections, input/output handling and basic hardware troubleshooting
+
+---
+
+## 🏆 Hackathon
+**Smart India Hackathon (SIH) 2026, Participant**
+Problem statement: *Intelligent Freight Forecasting for Bulk Cargo Imports*. I researched the challenges of overseas cargo transport and vessel chartering, and the factors that affect freight costs and procurement decisions.
+
+---
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🎓 Certification
+**TechA, Python Developer Certification | Infosys**
+
+## 🌱 Currently Learning
+Flask (Python web development) · Web development fundamentals · AI/ML basics
+
+---
+
+## 🌐 Socials
+- 💼 LinkedIn: *add your link here*
+- 📧 Email: *add your email here*
+- 🐙 GitHub: [laksr1809-wq](https://github.com/laksr1809-wq)
+- 📧 Email: *laksr1809@gmail.com*
+- 🐙 GitHub: [laksr1809-wq](https://github.com/laksr1809-wq)
